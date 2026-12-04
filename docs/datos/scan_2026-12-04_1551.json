@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-11-20T15:50:56.052359+00:00",
+  "scan_utc": "2026-12-04T15:51:12.874682+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 2,
+  "green_alerts": 55,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-11-20T15:50:41.500264+00:00",
+      "scan_utc": "2026-12-04T15:50:54.924663+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -1888,9 +1888,26 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 2,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -18.282588958740234,
+              "lon": -68.99685668945312,
+              "ring": "outer",
+              "time": "2026-12-04T15:43:05+00:00",
+              "energy_j": 6.285125499612626e-15,
+              "area_m2": 70196856.0
+            },
+            {
+              "lat": -18.289045333862305,
+              "lon": -68.946533203125,
+              "ring": "outer",
+              "time": "2026-12-04T15:47:19+00:00",
+              "energy_j": 2.328505769276512e-14,
+              "area_m2": 210590560.0
+            }
+          ]
         }
       }
     },
@@ -1899,7 +1916,7 @@
       "wwlln_id": "1505-012",
       "lat": -18.17,
       "lon": -69.15,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -1910,10 +1927,27 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
-          "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "inner": 1,
+          "outer": 1,
+          "alert": "YELLOW",
+          "positions": [
+            {
+              "lat": -18.282588958740234,
+              "lon": -68.99685668945312,
+              "ring": "inner",
+              "time": "2026-12-04T15:43:05+00:00",
+              "energy_j": 6.285125499612626e-15,
+              "area_m2": 70196856.0
+            },
+            {
+              "lat": -18.289045333862305,
+              "lon": -68.946533203125,
+              "ring": "outer",
+              "time": "2026-12-04T15:47:19+00:00",
+              "energy_j": 2.328505769276512e-14,
+              "area_m2": 210590560.0
+            }
+          ]
         }
       }
     },
@@ -1922,7 +1956,7 @@
       "wwlln_id": "1505-02-",
       "lat": -18.42,
       "lon": -69.092,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -1933,10 +1967,27 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
-          "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "inner": 1,
+          "outer": 1,
+          "alert": "YELLOW",
+          "positions": [
+            {
+              "lat": -18.282588958740234,
+              "lon": -68.99685668945312,
+              "ring": "inner",
+              "time": "2026-12-04T15:43:05+00:00",
+              "energy_j": 6.285125499612626e-15,
+              "area_m2": 70196856.0
+            },
+            {
+              "lat": -18.289045333862305,
+              "lon": -68.946533203125,
+              "ring": "outer",
+              "time": "2026-12-04T15:47:19+00:00",
+              "energy_j": 2.328505769276512e-14,
+              "area_m2": 210590560.0
+            }
+          ]
         }
       }
     },
@@ -1957,9 +2008,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -18.289045333862305,
+              "lon": -68.946533203125,
+              "ring": "outer",
+              "time": "2026-12-04T15:47:19+00:00",
+              "energy_j": 2.328505769276512e-14,
+              "area_m2": 210590560.0
+            }
+          ]
         }
       }
     },
