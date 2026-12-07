@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-11-23T00:50:47.823175+00:00",
+  "scan_utc": "2026-12-07T00:51:14.797398+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 1,
+  "green_alerts": 56,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-11-23T00:50:34.721713+00:00",
+      "scan_utc": "2026-12-07T00:50:42.906758+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -2984,9 +2984,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -43.27720642089844,
+              "lon": -72.1577377319336,
+              "ring": "outer",
+              "time": "2026-12-07T00:43:45+00:00",
+              "energy_j": 4.285133750928875e-15,
+              "area_m2": 138257280.0
+            }
+          ]
         }
       }
     },
@@ -3007,9 +3016,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -43.27720642089844,
+              "lon": -72.1577377319336,
+              "ring": "outer",
+              "time": "2026-12-07T00:43:45+00:00",
+              "energy_j": 4.285133750928875e-15,
+              "area_m2": 138257280.0
+            }
+          ]
         }
       }
     },
@@ -3018,7 +3036,7 @@
       "wwlln_id": "1508-05-",
       "lat": -43.18,
       "lon": -72.8,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -3029,10 +3047,19 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
+          "inner": 1,
           "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "alert": "RED",
+          "positions": [
+            {
+              "lat": -43.27720642089844,
+              "lon": -72.1577377319336,
+              "ring": "inner",
+              "time": "2026-12-07T00:43:45+00:00",
+              "energy_j": 4.285133750928875e-15,
+              "area_m2": 138257280.0
+            }
+          ]
         }
       }
     },
