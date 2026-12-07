@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-07T00:40:43.769745+00:00",
+  "scan_utc": "2026-12-07T00:45:45.145466+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -433,9 +433,18 @@
       "lat": -42.79,
       "lon": -72.44,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -43.27720642089844,
+          "lon": -72.1577377319336,
+          "ring": "outer",
+          "time": "2026-12-07T00:43:45+00:00",
+          "energy_j": 4.285133750928875e-15,
+          "area_m2": 138257280.0
+        }
+      ]
     },
     {
       "volcano": "Chaiten",
@@ -443,19 +452,37 @@
       "lat": -42.839,
       "lon": -72.65,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -43.27720642089844,
+          "lon": -72.1577377319336,
+          "ring": "outer",
+          "time": "2026-12-07T00:43:45+00:00",
+          "energy_j": 4.285133750928875e-15,
+          "area_m2": 138257280.0
+        }
+      ]
     },
     {
       "volcano": "Corcovado",
       "wwlln_id": "1508-05-",
       "lat": -43.192,
       "lon": -72.079,
-      "inner_flashes": 0,
+      "inner_flashes": 1,
       "outer_flashes": 0,
-      "alert": "GREEN",
-      "flash_positions": []
+      "alert": "RED",
+      "flash_positions": [
+        {
+          "lat": -43.27720642089844,
+          "lon": -72.1577377319336,
+          "ring": "inner",
+          "time": "2026-12-07T00:43:45+00:00",
+          "energy_j": 4.285133750928875e-15,
+          "area_m2": 138257280.0
+        }
+      ]
     },
     {
       "volcano": "Melimoyu",
