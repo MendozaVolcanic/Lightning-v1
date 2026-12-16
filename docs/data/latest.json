@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-12-16T22:06:34.448650+00:00",
+  "scan_utc": "2026-12-16T22:10:48.665274+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 1,
+  "green_alerts": 56,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-12-16T22:06:23.752876+00:00",
+      "scan_utc": "2026-12-16T22:10:40.419615+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -3187,7 +3187,7 @@
       "wwlln_id": "1508-057",
       "lat": -45.9,
       "lon": -72.97,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -3198,10 +3198,19 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
+          "inner": 1,
           "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "alert": "RED",
+          "positions": [
+            {
+              "lat": -46.02800750732422,
+              "lon": -73.05781555175781,
+              "ring": "inner",
+              "time": "2026-12-16T22:08:07+00:00",
+              "energy_j": 4.5328332558790263e-13,
+              "area_m2": 296047616.0
+            }
+          ]
         }
       }
     },

@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-16T22:06:23.752876+00:00",
+  "scan_utc": "2026-12-16T22:10:40.419615+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -556,10 +556,19 @@
       "wwlln_id": "1508-057",
       "lat": -45.9,
       "lon": -72.97,
-      "inner_flashes": 0,
+      "inner_flashes": 1,
       "outer_flashes": 0,
-      "alert": "GREEN",
-      "flash_positions": []
+      "alert": "RED",
+      "flash_positions": [
+        {
+          "lat": -46.02800750732422,
+          "lon": -73.05781555175781,
+          "ring": "inner",
+          "time": "2026-12-16T22:08:07+00:00",
+          "energy_j": 4.5328332558790263e-13,
+          "area_m2": 296047616.0
+        }
+      ]
     },
     {
       "volcano": "Wai Sano (IDN)",
