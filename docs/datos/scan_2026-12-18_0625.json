@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-12-04T06:21:12.240479+00:00",
+  "scan_utc": "2026-12-18T06:25:46.617671+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 1,
+  "green_alerts": 56,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-12-04T06:20:53.318829+00:00",
+      "scan_utc": "2026-12-18T06:25:38.177652+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -3053,9 +3053,26 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 2,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.65143585205078,
+              "lon": -73.32423400878906,
+              "ring": "outer",
+              "time": "2026-12-18T06:15:40+00:00",
+              "energy_j": 2.92850325152999e-14,
+              "area_m2": 357240960.0
+            },
+            {
+              "lat": -44.53788375854492,
+              "lon": -73.0328369140625,
+              "ring": "outer",
+              "time": "2026-12-18T06:18:50+00:00",
+              "energy_j": 7.430255195839397e-12,
+              "area_m2": 2206928128.0
+            }
+          ]
         }
       }
     },
@@ -3064,7 +3081,7 @@
       "wwlln_id": "1508-054",
       "lat": -44.7,
       "lon": -73.08,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -3075,10 +3092,27 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
+          "inner": 2,
           "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "alert": "RED",
+          "positions": [
+            {
+              "lat": -44.65143585205078,
+              "lon": -73.32423400878906,
+              "ring": "inner",
+              "time": "2026-12-18T06:15:40+00:00",
+              "energy_j": 2.92850325152999e-14,
+              "area_m2": 357240960.0
+            },
+            {
+              "lat": -44.53788375854492,
+              "lon": -73.0328369140625,
+              "ring": "inner",
+              "time": "2026-12-18T06:18:50+00:00",
+              "energy_j": 7.430255195839397e-12,
+              "area_m2": 2206928128.0
+            }
+          ]
         }
       }
     },
@@ -3099,9 +3133,26 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 2,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.65143585205078,
+              "lon": -73.32423400878906,
+              "ring": "outer",
+              "time": "2026-12-18T06:15:40+00:00",
+              "energy_j": 2.92850325152999e-14,
+              "area_m2": 357240960.0
+            },
+            {
+              "lat": -44.53788375854492,
+              "lon": -73.0328369140625,
+              "ring": "outer",
+              "time": "2026-12-18T06:18:50+00:00",
+              "energy_j": 7.430255195839397e-12,
+              "area_m2": 2206928128.0
+            }
+          ]
         }
       }
     },
@@ -3122,9 +3173,26 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 2,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.65143585205078,
+              "lon": -73.32423400878906,
+              "ring": "outer",
+              "time": "2026-12-18T06:15:40+00:00",
+              "energy_j": 2.92850325152999e-14,
+              "area_m2": 357240960.0
+            },
+            {
+              "lat": -44.53788375854492,
+              "lon": -73.0328369140625,
+              "ring": "outer",
+              "time": "2026-12-18T06:18:50+00:00",
+              "energy_j": 7.430255195839397e-12,
+              "area_m2": 2206928128.0
+            }
+          ]
         }
       }
     },
