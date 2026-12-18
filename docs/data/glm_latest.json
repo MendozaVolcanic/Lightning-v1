@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-18T10:10:47.726226+00:00",
+  "scan_utc": "2026-12-18T10:15:47.141386+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -489,10 +489,19 @@
       "wwlln_id": "1508-052",
       "lat": -44.081,
       "lon": -72.857,
-      "inner_flashes": 0,
+      "inner_flashes": 1,
       "outer_flashes": 0,
-      "alert": "GREEN",
-      "flash_positions": []
+      "alert": "RED",
+      "flash_positions": [
+        {
+          "lat": -44.05164337158203,
+          "lon": -72.90044403076172,
+          "ring": "inner",
+          "time": "2026-12-18T10:14:08+00:00",
+          "energy_j": 1.2302802006314284e-12,
+          "area_m2": 633908096.0
+        }
+      ]
     },
     {
       "volcano": "Mentolat",
@@ -500,9 +509,18 @@
       "lat": -44.7,
       "lon": -73.082,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -44.05164337158203,
+          "lon": -72.90044403076172,
+          "ring": "outer",
+          "time": "2026-12-18T10:14:08+00:00",
+          "energy_j": 1.2302802006314284e-12,
+          "area_m2": 633908096.0
+        }
+      ]
     },
     {
       "volcano": "Cay",
