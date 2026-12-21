@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-21T10:00:54.194998+00:00",
+  "scan_utc": "2026-12-21T10:05:44.153288+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -233,19 +233,37 @@
       "lat": -36.2,
       "lon": -71.17,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -36.92742919921875,
+          "lon": -71.53314971923828,
+          "ring": "outer",
+          "time": "2026-12-21T10:01:21+00:00",
+          "energy_j": 7.628484432684046e-14,
+          "area_m2": 530749280.0
+        }
+      ]
     },
     {
       "volcano": "Nevados de Chillan",
       "wwlln_id": "1507-07-",
       "lat": -36.868,
       "lon": -71.378,
-      "inner_flashes": 0,
+      "inner_flashes": 1,
       "outer_flashes": 0,
-      "alert": "GREEN",
-      "flash_positions": []
+      "alert": "RED",
+      "flash_positions": [
+        {
+          "lat": -36.92742919921875,
+          "lon": -71.53314971923828,
+          "ring": "inner",
+          "time": "2026-12-21T10:01:21+00:00",
+          "energy_j": 7.628484432684046e-14,
+          "area_m2": 530749280.0
+        }
+      ]
     },
     {
       "volcano": "Antuco",
@@ -253,9 +271,18 @@
       "lat": -37.419,
       "lon": -71.341,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -36.92742919921875,
+          "lon": -71.53314971923828,
+          "ring": "outer",
+          "time": "2026-12-21T10:01:21+00:00",
+          "energy_j": 7.628484432684046e-14,
+          "area_m2": 530749280.0
+        }
+      ]
     },
     {
       "volcano": "Copahue",
