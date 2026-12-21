@@ -321,9 +321,16 @@ const MARKER = {
 
 // ── Mapa ──────────────────────────────────────────────────────────────────
 const map = L.map('map').setView([-37, -71], 5);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    attribution: '\u00a9 OpenStreetMap \u00a9 CARTO | WWLLN U. Washington | GLM NOAA GOES-19',
-    maxZoom: 19
+// Mapa base: Esri Dark Gray (sin clave). CARTO dark_all dejó de servir sin
+// API key (dic-2026: cada tesela devuelve "API KEY REQUIRED"), lo que dejó
+// el mapa en blanco aunque los datos seguían llegando.
+const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
+L.tileLayer(ESRI + 'World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles \u00a9 Esri, HERE, Garmin, \u00a9 OpenStreetMap | WWLLN U. Washington | GLM NOAA GOES-19',
+    maxZoom: 16
+}).addTo(map);
+L.tileLayer(ESRI + 'World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 16
 }).addTo(map);
 
 let markers       = {};
