@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-22T07:45:42.717375+00:00",
+  "scan_utc": "2026-12-22T07:50:35.319578+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -83,26 +83,35 @@
       "lat": -18.109,
       "lon": -69.506,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -18.05632781982422,
+          "lon": -69.12911224365234,
+          "ring": "outer",
+          "time": "2026-12-22T07:45:55+00:00",
+          "energy_j": 1.628508593709728e-14,
+          "area_m2": 280024416.0
+        }
+      ]
     },
     {
       "volcano": "Parinacota",
       "wwlln_id": "1505-012",
       "lat": -18.171,
       "lon": -69.145,
-      "inner_flashes": 0,
-      "outer_flashes": 1,
-      "alert": "GREEN",
+      "inner_flashes": 1,
+      "outer_flashes": 0,
+      "alert": "RED",
       "flash_positions": [
         {
-          "lat": -18.191862106323242,
-          "lon": -68.4861831665039,
-          "ring": "outer",
-          "time": "2026-12-22T07:32:49+00:00",
-          "energy_j": 2.2285062453697956e-14,
-          "area_m2": 210590560.0
+          "lat": -18.05632781982422,
+          "lon": -69.12911224365234,
+          "ring": "inner",
+          "time": "2026-12-22T07:45:55+00:00",
+          "energy_j": 1.628508593709728e-14,
+          "area_m2": 280024416.0
         }
       ]
     },
@@ -116,12 +125,12 @@
       "alert": "GREEN",
       "flash_positions": [
         {
-          "lat": -18.191862106323242,
-          "lon": -68.4861831665039,
+          "lat": -18.05632781982422,
+          "lon": -69.12911224365234,
           "ring": "outer",
-          "time": "2026-12-22T07:32:49+00:00",
-          "energy_j": 2.2285062453697956e-14,
-          "area_m2": 210590560.0
+          "time": "2026-12-22T07:45:55+00:00",
+          "energy_j": 1.628508593709728e-14,
+          "area_m2": 280024416.0
         }
       ]
     },
