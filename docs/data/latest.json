@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-12-22T13:35:43.513406+00:00",
+  "scan_utc": "2026-12-22T13:40:51.240074+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 1,
+  "green_alerts": 56,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-12-22T13:35:37.791532+00:00",
+      "scan_utc": "2026-12-22T13:40:43.437577+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -2060,7 +2060,7 @@
       "wwlln_id": "1507-01-",
       "lat": -33.4,
       "lon": -69.8,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -2071,10 +2071,27 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
+          "inner": 2,
           "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "alert": "RED",
+          "positions": [
+            {
+              "lat": -33.47892379760742,
+              "lon": -69.91238403320312,
+              "ring": "inner",
+              "time": "2026-12-22T13:35:38+00:00",
+              "energy_j": 6.285125499612626e-15,
+              "area_m2": 68060432.0
+            },
+            {
+              "lat": -33.490413665771484,
+              "lon": -69.91088104248047,
+              "ring": "inner",
+              "time": "2026-12-22T13:37:12+00:00",
+              "energy_j": 9.285114181429438e-15,
+              "area_m2": 136273456.0
+            }
+          ]
         }
       }
     },
@@ -2095,9 +2112,26 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 2,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -33.47892379760742,
+              "lon": -69.91238403320312,
+              "ring": "outer",
+              "time": "2026-12-22T13:35:38+00:00",
+              "energy_j": 6.285125499612626e-15,
+              "area_m2": 68060432.0
+            },
+            {
+              "lat": -33.490413665771484,
+              "lon": -69.91088104248047,
+              "ring": "outer",
+              "time": "2026-12-22T13:37:12+00:00",
+              "energy_j": 9.285114181429438e-15,
+              "area_m2": 136273456.0
+            }
+          ]
         }
       }
     },

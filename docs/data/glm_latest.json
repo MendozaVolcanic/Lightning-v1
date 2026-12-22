@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-22T13:35:37.791532+00:00",
+  "scan_utc": "2026-12-22T13:40:43.437577+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -162,10 +162,27 @@
       "wwlln_id": "1507-01-",
       "lat": -33.408,
       "lon": -69.822,
-      "inner_flashes": 0,
+      "inner_flashes": 2,
       "outer_flashes": 0,
-      "alert": "GREEN",
-      "flash_positions": []
+      "alert": "RED",
+      "flash_positions": [
+        {
+          "lat": -33.47892379760742,
+          "lon": -69.91238403320312,
+          "ring": "inner",
+          "time": "2026-12-22T13:35:38+00:00",
+          "energy_j": 6.285125499612626e-15,
+          "area_m2": 68060432.0
+        },
+        {
+          "lat": -33.490413665771484,
+          "lon": -69.91088104248047,
+          "ring": "inner",
+          "time": "2026-12-22T13:37:12+00:00",
+          "energy_j": 9.285114181429438e-15,
+          "area_m2": 136273456.0
+        }
+      ]
     },
     {
       "volcano": "San Jose",
@@ -173,9 +190,26 @@
       "lat": -33.787,
       "lon": -69.897,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 2,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -33.47892379760742,
+          "lon": -69.91238403320312,
+          "ring": "outer",
+          "time": "2026-12-22T13:35:38+00:00",
+          "energy_j": 6.285125499612626e-15,
+          "area_m2": 68060432.0
+        },
+        {
+          "lat": -33.490413665771484,
+          "lon": -69.91088104248047,
+          "ring": "outer",
+          "time": "2026-12-22T13:37:12+00:00",
+          "energy_j": 9.285114181429438e-15,
+          "area_m2": 136273456.0
+        }
+      ]
     },
     {
       "volcano": "Tinguiririca",
