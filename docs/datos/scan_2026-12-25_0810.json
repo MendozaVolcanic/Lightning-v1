@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-12-11T08:06:15.456794+00:00",
+  "scan_utc": "2026-12-25T08:10:58.609788+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 1,
+  "green_alerts": 56,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-12-11T08:05:42.121953+00:00",
+      "scan_utc": "2026-12-25T08:10:46.078269+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -3041,7 +3041,7 @@
       "wwlln_id": "1508-052",
       "lat": -44.08,
       "lon": -72.88,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -3052,17 +3052,17 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
-          "outer": 1,
-          "alert": "GREEN",
+          "inner": 1,
+          "outer": 0,
+          "alert": "RED",
           "positions": [
             {
-              "lat": -43.96228790283203,
-              "lon": -73.91512298583984,
-              "ring": "outer",
-              "time": "2026-12-11T07:59:37+00:00",
+              "lat": -44.04641342163086,
+              "lon": -72.64358520507812,
+              "ring": "inner",
+              "time": "2026-12-25T08:00:42+00:00",
               "energy_j": 2.285142002245123e-15,
-              "area_m2": 70196856.0
+              "area_m2": 70349456.0
             }
           ]
         }
@@ -3085,9 +3085,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.04641342163086,
+              "lon": -72.64358520507812,
+              "ring": "outer",
+              "time": "2026-12-25T08:00:42+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 70349456.0
+            }
+          ]
         }
       }
     },
