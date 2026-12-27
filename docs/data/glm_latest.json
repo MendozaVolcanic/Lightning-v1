@@ -1,11 +1,11 @@
 {
-  "scan_utc": "2026-12-27T14:25:43.510824+00:00",
+  "scan_utc": "2026-12-27T14:30:48.209071+00:00",
   "source": "GLM-G19",
   "window_minutes": 15,
   "total_volcanoes": 57,
-  "red_alerts": 0,
+  "red_alerts": 1,
   "yellow_alerts": 0,
-  "green_alerts": 57,
+  "green_alerts": 56,
   "volcanoes": [
     {
       "volcano": "Acatenango",
@@ -83,9 +83,18 @@
       "lat": -18.109,
       "lon": -69.506,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -18.34954833984375,
+          "lon": -69.235595703125,
+          "ring": "outer",
+          "time": "2026-12-27T14:29:11+00:00",
+          "energy_j": 4.285133750928875e-15,
+          "area_m2": 70196856.0
+        }
+      ]
     },
     {
       "volcano": "Parinacota",
@@ -93,19 +102,37 @@
       "lat": -18.171,
       "lon": -69.145,
       "inner_flashes": 0,
-      "outer_flashes": 0,
+      "outer_flashes": 1,
       "alert": "GREEN",
-      "flash_positions": []
+      "flash_positions": [
+        {
+          "lat": -18.34954833984375,
+          "lon": -69.235595703125,
+          "ring": "outer",
+          "time": "2026-12-27T14:29:11+00:00",
+          "energy_j": 4.285133750928875e-15,
+          "area_m2": 70196856.0
+        }
+      ]
     },
     {
       "volcano": "Guallatiri",
       "wwlln_id": "1505-02-",
       "lat": -18.428,
       "lon": -69.085,
-      "inner_flashes": 0,
+      "inner_flashes": 1,
       "outer_flashes": 0,
-      "alert": "GREEN",
-      "flash_positions": []
+      "alert": "RED",
+      "flash_positions": [
+        {
+          "lat": -18.34954833984375,
+          "lon": -69.235595703125,
+          "ring": "inner",
+          "time": "2026-12-27T14:29:11+00:00",
+          "energy_j": 4.285133750928875e-15,
+          "area_m2": 70196856.0
+        }
+      ]
     },
     {
       "volcano": "Isluga",
