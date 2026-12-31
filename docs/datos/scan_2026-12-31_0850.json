@@ -1,9 +1,9 @@
 {
-  "scan_utc": "2026-12-17T08:50:57.809662+00:00",
+  "scan_utc": "2026-12-31T08:50:49.456078+00:00",
   "total_volcanoes": 57,
   "red_alerts": 0,
-  "yellow_alerts": 0,
-  "green_alerts": 57,
+  "yellow_alerts": 1,
+  "green_alerts": 56,
   "sources": {
     "wwlln": {
       "available": true,
@@ -13,7 +13,7 @@
     },
     "glm": {
       "available": true,
-      "scan_utc": "2026-12-17T08:50:48.979136+00:00",
+      "scan_utc": "2026-12-31T08:50:41.428591+00:00",
       "window_minutes": 15,
       "error": null
     }
@@ -2823,9 +2823,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -41.35136795043945,
+              "lon": -72.0591812133789,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:51+00:00",
+              "energy_j": 1.2851459161450102e-15,
+              "area_m2": 66076604.0
+            }
+          ]
         }
       }
     },
@@ -2846,9 +2855,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -41.35136795043945,
+              "lon": -72.0591812133789,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:51+00:00",
+              "energy_j": 1.2851459161450102e-15,
+              "area_m2": 66076604.0
+            }
+          ]
         }
       }
     },
@@ -2869,9 +2887,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -41.35136795043945,
+              "lon": -72.0591812133789,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:51+00:00",
+              "energy_j": 1.2851459161450102e-15,
+              "area_m2": 66076604.0
+            }
+          ]
         }
       }
     },
@@ -2892,9 +2919,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -41.35136795043945,
+              "lon": -72.0591812133789,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:51+00:00",
+              "energy_j": 1.2851459161450102e-15,
+              "area_m2": 66076604.0
+            }
+          ]
         }
       }
     },
@@ -2915,9 +2951,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -41.35136795043945,
+              "lon": -72.0591812133789,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:51+00:00",
+              "energy_j": 1.2851459161450102e-15,
+              "area_m2": 66076604.0
+            }
+          ]
         }
       }
     },
@@ -2938,9 +2983,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -41.35136795043945,
+              "lon": -72.0591812133789,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:51+00:00",
+              "energy_j": 1.2851459161450102e-15,
+              "area_m2": 66076604.0
+            }
+          ]
         }
       }
     },
@@ -2984,9 +3038,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -43.35683822631836,
+              "lon": -72.04904174804688,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:14+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 138562496.0
+            }
+          ]
         }
       }
     },
@@ -3007,9 +3070,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -43.35683822631836,
+              "lon": -72.04904174804688,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:14+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 138562496.0
+            }
+          ]
         }
       }
     },
@@ -3018,7 +3090,7 @@
       "wwlln_id": "1508-05-",
       "lat": -43.18,
       "lon": -72.8,
-      "alert": "GREEN",
+      "alert": "YELLOW",
       "sources": {
         "wwlln": {
           "available": true,
@@ -3029,10 +3101,19 @@
         },
         "glm": {
           "available": true,
-          "inner": 0,
+          "inner": 1,
           "outer": 0,
-          "alert": "GREEN",
-          "positions": []
+          "alert": "RED",
+          "positions": [
+            {
+              "lat": -43.35683822631836,
+              "lon": -72.04904174804688,
+              "ring": "inner",
+              "time": "2026-12-31T08:40:14+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 138562496.0
+            }
+          ]
         }
       }
     },
@@ -3053,9 +3134,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.604095458984375,
+              "lon": -73.4771728515625,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:18+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 71417672.0
+            }
+          ]
         }
       }
     },
@@ -3076,9 +3166,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.604095458984375,
+              "lon": -73.4771728515625,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:18+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 71417672.0
+            }
+          ]
         }
       }
     },
@@ -3099,9 +3198,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.604095458984375,
+              "lon": -73.4771728515625,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:18+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 71417672.0
+            }
+          ]
         }
       }
     },
@@ -3122,9 +3230,18 @@
         "glm": {
           "available": true,
           "inner": 0,
-          "outer": 0,
+          "outer": 1,
           "alert": "GREEN",
-          "positions": []
+          "positions": [
+            {
+              "lat": -44.604095458984375,
+              "lon": -73.4771728515625,
+              "ring": "outer",
+              "time": "2026-12-31T08:40:18+00:00",
+              "energy_j": 2.285142002245123e-15,
+              "area_m2": 71417672.0
+            }
+          ]
         }
       }
     },
